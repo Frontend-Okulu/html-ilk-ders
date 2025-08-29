@@ -1,1 +1,1 @@
-# Derste yaptığımız örnekleri ve notları buradan kolay erişebilirsiniz.
+# Derste yaptığımız örnekleri ve notlara buradan kolay erişebilirsiniz.
